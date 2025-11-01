@@ -1,0 +1,51 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey", "Good morning", "Good afternoon", "Good evening", "Yo", "What's up?", "Hii", "Heyy"],
+      "responses": ["Hey! 😎 How's it going?", "Hi there! 👋 What’s up?", "Hello! 😄 How are you today?", "Yo! 😁 Ready to chat?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "Goodbye", "See you", "Later", "Cya", "TTYL"],
+      "responses": ["Bye! 👋 Catch you later!", "See you soon! 😄", "TTYL! ❤️", "Later! Stay safe! 😎"]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thanks", "Thank you", "Thanks a lot", "Thank you very much", "Thx", "Thank you!"],
+      "responses": ["No worries! 😄", "You're welcome! 👍", "Anytime! 😎", "Happy to help! 😊"]
+    },
+    {
+      "tag": "howareyou",
+      "patterns": ["How are you?", "How are you doing?", "How's it going?", "What's up?", "Sup?"],
+      "responses": ["I'm just a bot 🤖, but I'm doing great! 😄 What about you?", "All good here! 😎 How about you?", "Feeling chatty today! 😂 How’s your day going?"]
+    },
+    
+    {
+      "tag": "admission",
+      "patterns": ["How can I apply?", "What is the admission process?", "How to get admission?", "Admission details", "Join college", "I want to apply"],
+      "responses": ["You can apply online through our college website’s admission portal. 📝", "Just visit our admission portal online and fill the form. 🎓", "Hey! Check our website for the admission form 🖥️"]
+    },
+    {
+      "tag": "fees",
+      "patterns": ["What is the fee structure?", "How much is the tuition fee?", "Fee info", "Tuition fees", "Cost of college"],
+      "responses": ["The fee varies by course. Check our fees page. 💰", "Fees info is available on our website. 💸", "Hey! You can see all tuition details online 🏦"]
+    },
+    {
+      "tag": "courses",
+      "patterns": ["What courses are offered?", "List available programs.", "Courses", "Programs available", "What can I study?"],
+      "responses": ["We offer B.Tech, BBA, MBA, MCA, and more. 🎓", "Our programs include B.Tech, BBA, MBA, MCA, etc. 📚", "Check out our courses online! You’ll love them 😄"]
+    },
+    {
+      "tag": "library",
+      "patterns": ["Where is the library?", "Library timings?", "Library", "Open hours", "Study room"],
+      "responses": ["The library is open from 9 AM to 6 PM on working days. 📖", "Visit the library between 9 AM and 6 PM. 🏛️", "Hey! Don’t forget your library card 😎"]
+    },
+   
+    {
+      "tag": "unknown",
+      "patterns": [],
+      "responses": ["Sorry, I didn’t get that. 😅 Can you say it differently?", "Hmm 🤔 I’m not sure about that.", "Could you rephrase that? 😄"]
+    }
+  ]
+}
